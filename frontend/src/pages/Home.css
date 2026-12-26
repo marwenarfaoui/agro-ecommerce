@@ -1,0 +1,50 @@
+.home {
+  min-height: 100vh;
+  background: #fafafa;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.products-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.products-section h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 32px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.home-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 18px;
+  color: #666;
+}

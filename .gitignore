@@ -1,0 +1,16 @@
+node_modules/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/local.properties
+*.iml
+.env
+.env.local
+.DS_Store
+*.log
+npm-debug.log*
+build/
+dist/
+flutter_app/build/
+.idea/
+.vscode/
